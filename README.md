@@ -30,7 +30,7 @@ Aplikasi Islamic Companion dengan fitur Qibla Direction dan Prayer Times untuk U
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/Parzival-Desu/testing_apk.git
+git clone https://github.com/Parzival-Desu/Islamic_Companion/.git
 cd islamic-companion-app
 flutter pub get
 ```
