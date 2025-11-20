@@ -94,18 +94,36 @@ Pemrograman Mobile 2 - TIF RP 23 CID A
 
 ## 📸 Screenshots
 
-![App Screenshot](SplashScreen.jpg)
-- Splash Screen
-![App Screenshot](Login.jpg)
-- Login Page
-![App Screenshot](Register.jpg)
-- Register Page
-![App Screenshot](Qibla.jpg)
-- Qibla Compass
-![App Screenshot](PrayerTimes.jpg)
-- Prayer Times
-![App Screenshot](About.jpg)
-- About Page
+<table>
+  <tr>
+    <td align="center">
+      <img src="Screenshots/SplashScreen.jpg" width="250"/><br>
+      <sub>Splash Screen</sub>
+    </td>
+    <td align="center">
+      <img src="Screenshots/Login.jpg" width="250"/><br>
+      <sub>Login Page</sub>
+    </td>
+    <td align="center">
+      <img src="Screenshots/Register.jpg" width="250"/><br>
+      <sub>Register Page</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="Screenshots/Qibla.jpg" width="250"/><br>
+      <sub>Qibla Compass</sub>
+    </td>
+    <td align="center">
+      <img src="Screenshots/PrayerTimes.jpg" width="250"/><br>
+      <sub>Prayer Times</sub>
+    </td>
+    <td align="center">
+      <img src="Screenshots/About.jpg" width="250"/><br>
+      <sub>About Page</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
